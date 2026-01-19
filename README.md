@@ -47,7 +47,7 @@ Built with modern Python tools for high performance and scalability.
     * Open your browser to: `http://127.0.0.1:8000/docs`
     * Use the "Authorize" button to login with your registered user credentials.
 
-## 📚 API Endpoints
+##  API Endpoints
 
 ### **Authentication**
 * `POST /register` - Create a new user account.
